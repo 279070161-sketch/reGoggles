@@ -1,7 +1,11 @@
+import { getInitialLang, saveLang, applyTranslations, t } from './i18n.js';
+
 // ==========================================================================
 // reGoggles Banner - Section Logic (Hero 使用静态图，已移除 3D 模型)
 // ==========================================================================
 function initApp() {
+  let currentLang = getInitialLang();
+  applyTranslations(currentLang);
 
   // Modal Elements
   const modalBackdrop = document.getElementById('action-modal');
@@ -288,13 +292,13 @@ function initApp() {
       target: e?.currentTarget?.id || 'join-btn'
     });
     openModal({
-      title: 'Join Community',
-      desc: 'Subscribe and Join Our Discord Community.',
-      btnText: 'Subscribe & Join Community',
+      title: t(currentLang, 'modal.join.title'),
+      desc: t(currentLang, 'modal.join.desc'),
+      btnText: t(currentLang, 'modal.join.btn'),
       showDiscord: true,
       showPrivacy: true,
-      successTitle: 'Welcome to the Community!',
-      successDesc: 'Thank you for joining our community! Click below to enter our Discord channel.'
+      successTitle: t(currentLang, 'modal.join.successTitle'),
+      successDesc: t(currentLang, 'modal.join.successDesc')
     });
   };
 
@@ -304,13 +308,13 @@ function initApp() {
       target: e?.currentTarget?.id || 'subscribe-btn'
     });
     openModal({
-      title: 'Subscribe for Updates',
-      desc: 'Be the first to know about reGoggles launch and early access.',
-      btnText: 'Subscribe',
+      title: t(currentLang, 'modal.sub.title'),
+      desc: t(currentLang, 'modal.sub.desc'),
+      btnText: t(currentLang, 'modal.sub.btn'),
       showDiscord: false,
       showPrivacy: true,
-      successTitle: 'Thank you for subscribing!',
-      successDesc: 'Be the first to know about reGoggles launch and early access.'
+      successTitle: t(currentLang, 'modal.sub.successTitle'),
+      successDesc: t(currentLang, 'modal.sub.successDesc')
     });
   };
 
@@ -370,7 +374,7 @@ function initApp() {
 
       if (modalPrivacyCheckbox && modalPrivacyRow && modalPrivacyRow.style.display !== 'none' && !modalPrivacyCheckbox.checked) {
         if (errorMsgEl) {
-          errorMsgEl.textContent = 'Please check the box to agree to our Privacy Policy.';
+          errorMsgEl.textContent = t(currentLang, 'modal.privacyError');
           errorMsgEl.style.display = 'block';
         }
         if (modalPrivacyRow) {
@@ -382,8 +386,8 @@ function initApp() {
         modalPrivacyRow.classList.remove('privacy-error');
       }
 
-      const originalBtnText = modalBtnText ? modalBtnText.textContent : 'Subscribe';
-      if (modalBtnText) modalBtnText.textContent = 'Subscribing...';
+      const originalBtnText = modalBtnText ? modalBtnText.textContent : t(currentLang, 'modal.sub.btn');
+      if (modalBtnText) modalBtnText.textContent = t(currentLang, 'modal.subscribing');
       if (modalSubmitBtn) modalSubmitBtn.disabled = true;
 
       const triggerSuccess = () => {
@@ -465,7 +469,7 @@ function initApp() {
     modalPrivacyCheckbox.addEventListener('change', () => {
       if (modalPrivacyCheckbox.checked) {
         const errorMsgEl = document.getElementById('modal-error-msg');
-        if (errorMsgEl && errorMsgEl.textContent.includes('Privacy Policy')) {
+        if (errorMsgEl && (errorMsgEl.textContent.includes('Privacy Policy') || errorMsgEl.textContent.includes('隐私政策'))) {
           errorMsgEl.style.display = 'none';
           errorMsgEl.textContent = '';
         }
@@ -507,6 +511,27 @@ function initApp() {
       closeModal();
     }
   });
+
+  // ==========================================================================
+  // Header Language Switcher (EN / 中文)
+  // ==========================================================================
+  const langToggleBtn = document.getElementById('lang-toggle-btn');
+  if (langToggleBtn) {
+    langToggleBtn.addEventListener('click', () => {
+      currentLang = currentLang === 'en' ? 'zh' : 'en';
+      saveLang(currentLang);
+      applyTranslations(currentLang);
+      trackEvent('lang_switch', '切换语言: ' + currentLang, {
+        target: 'lang-toggle-btn',
+        extra_info: currentLang,
+        section: 'Navigation'
+      });
+      requestAnimationFrame(() => {
+        measureParallax();
+        measureScreenNav();
+      });
+    });
+  }
 
   // ==========================================================================
   // Header Navigation Menu Toggle & Smooth Anchor Scroll Logic

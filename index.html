@@ -71,9 +71,18 @@
         </a>
 
         <div class="header-nav-buttons">
+          <button type="button" class="lang-btn" id="lang-toggle-btn" aria-label="Switch language to Chinese">
+            <svg class="lang-globe-icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+            <span class="lang-text">EN</span>
+          </button>
+
           <div class="menu-btn-wrapper">
             <button class="menu-btn" id="header-menu-btn" aria-expanded="false" aria-controls="nav-dropdown-menu">
-              <span class="menu-text">Menu</span>
+              <span class="menu-text" data-i18n="nav.menu">Menu</span>
               <div class="burger-icon">
                 <span></span>
                 <span></span>
@@ -84,21 +93,21 @@
             <!-- Quick Section Anchor Navigation Menu (Anchored directly under Menu button) -->
             <nav class="nav-dropdown-menu" id="nav-dropdown-menu" aria-label="Main Navigation">
               <ul class="nav-links-list">
-                <li><a href="#hero" class="nav-link-item">Home</a></li>
-                <li><a href="#field-work" class="nav-link-item">Applications</a></li>
-                <li><a href="#features" class="nav-link-item">Features</a></li>
-                <li><a href="#sensing-system" class="nav-link-item">Expansions</a></li>
-                <li><a href="#protective-design" class="nav-link-item">Protection Design</a></li>
-                <li><a href="#your-rules" class="nav-link-item">AI Souvrinty</a></li>
-                <li><a href="#open-sdk" class="nav-link-item">Open Source</a></li>
-                <li><a href="#community-builders" class="nav-link-item">Join Community</a></li>
-                <li><a href="#customization" class="nav-link-item">Customization</a></li>
+                <li><a href="#hero" class="nav-link-item" data-i18n="nav.home">Home</a></li>
+                <li><a href="#field-work" class="nav-link-item" data-i18n="nav.applications">Applications</a></li>
+                <li><a href="#features" class="nav-link-item" data-i18n="nav.features">Features</a></li>
+                <li><a href="#sensing-system" class="nav-link-item" data-i18n="nav.expansions">Expansions</a></li>
+                <li><a href="#protective-design" class="nav-link-item" data-i18n="nav.protection">Protection Design</a></li>
+                <li><a href="#your-rules" class="nav-link-item" data-i18n="nav.sovereignty">AI Souvrinty</a></li>
+                <li><a href="#open-sdk" class="nav-link-item" data-i18n="nav.openSource">Open Source</a></li>
+                <li><a href="#community-builders" class="nav-link-item" data-i18n="nav.joinCommunity">Join Community</a></li>
+                <li><a href="#customization" class="nav-link-item" data-i18n="nav.customization">Customization</a></li>
               </ul>
             </nav>
           </div>
 
           <a href="https://www.seeedstudio.com/contacts" target="_blank" rel="noopener noreferrer" class="contact-btn" id="nav-contact-btn" aria-label="Contact reGoggles Team">
-            <span class="contact-text">Contact</span>
+            <span class="contact-text" data-i18n="nav.contact">Contact</span>
             <div class="arrow-circle">
               <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M1 7H13M13 7L7 1M13 7L7 13" stroke="#142325" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -118,17 +127,17 @@
           <div class="hero-split-layout">
             <div class="top-left-content">
               <h1 class="hero-brand-title">reGoggles</h1>
-              <p class="hero-intro-text">
+              <p class="hero-intro-text" data-i18n="hero.intro">
                 Open Smart Goggles For Industrial AI Assistance
               </p>
 
               <!-- Hero Action Buttons -->
               <div class="hero-cta-group">
                 <button class="hero-btn hero-btn-secondary" id="hero-subscribe-btn" type="button">
-                  <span>Subscribe for Updates</span>
+                  <span data-i18n="hero.subscribe">Subscribe for Updates</span>
                 </button>
                 <button class="hero-btn hero-btn-secondary" id="hero-join-btn" type="button">
-                  <span>Join Community</span>
+                  <span data-i18n="hero.join">Join Community</span>
                 </button>
               </div>
             </div>
@@ -148,7 +157,7 @@
         <!-- 4. Bottom Annotation Bar (Placed on Bottom Left) -->
         <div class="bottom-annotation-bar">
           <div class="annotation-right">
-            <p class="annotation-text">
+            <p class="annotation-text" data-i18n="hero.annotation">
               Currently in development. Product design and features are subject to change before final release.
             </p>
           </div>
@@ -179,7 +188,7 @@
         <div class="fieldwork-container">
           
           <!-- Big Main Title at Top of Section Content -->
-          <h2 class="fieldwork-main-title">
+          <h2 class="fieldwork-main-title" data-i18n="fw.title">
             Sees What the Workers See, Enables What They Couldn't
           </h2>
 
@@ -188,7 +197,7 @@
             
             <!-- Left Column: Introduction text (fieldwork-subtitle) + 6 Tabs -->
             <div class="fieldwork-left-col">
-              <p class="fieldwork-subtitle">
+              <p class="fieldwork-subtitle" data-i18n="fw.subtitle">
                 By capturing, recording, and streaming the first-person perspective of field technicians, reGoggles delivers the data to cloud or on-device AI for analysis. This enables early warning, real-time documentation, and post-event optimization.
               </p>
 
@@ -203,7 +212,7 @@
                       <circle cx="12" cy="11" r="3"/>
                     </svg>
                   </div>
-                  <span class="tab-en-title">First-Person Inspection</span>
+                  <span class="tab-en-title" data-i18n="fw.tab1">First-Person Inspection</span>
                   <div class="tab-arrow" aria-hidden="true">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                       <polyline points="9 18 15 12 9 6"></polyline>
@@ -220,7 +229,7 @@
                       <line x1="6" y1="20" x2="6" y2="14"/>
                     </svg>
                   </div>
-                  <span class="tab-en-title">Data-Based Improvement</span>
+                  <span class="tab-en-title" data-i18n="fw.tab2">Data-Based Improvement</span>
                   <div class="tab-arrow" aria-hidden="true">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                       <polyline points="9 18 15 12 9 6"></polyline>
@@ -235,7 +244,7 @@
                       <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
                     </svg>
                   </div>
-                  <span class="tab-en-title">On-Site PPE Monitoring</span>
+                  <span class="tab-en-title" data-i18n="fw.tab3">On-Site PPE Monitoring</span>
                   <div class="tab-arrow" aria-hidden="true">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                       <polyline points="9 18 15 12 9 6"></polyline>
@@ -254,7 +263,7 @@
                       <path d="M17 19h4"/>
                     </svg>
                   </div>
-                  <span class="tab-en-title">Hands-Free Copilot</span>
+                  <span class="tab-en-title" data-i18n="fw.tab4">Hands-Free Copilot</span>
                   <div class="tab-arrow" aria-hidden="true">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                       <polyline points="9 18 15 12 9 6"></polyline>
@@ -270,7 +279,7 @@
                       <rect x="1" y="5" width="15" height="14" rx="2" ry="2"/>
                     </svg>
                   </div>
-                  <span class="tab-en-title">Evidence Recording</span>
+                  <span class="tab-en-title" data-i18n="fw.tab5">Evidence Recording</span>
                   <div class="tab-arrow" aria-hidden="true">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                       <polyline points="9 18 15 12 9 6"></polyline>
@@ -287,7 +296,7 @@
                       <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
                     </svg>
                   </div>
-                  <span class="tab-en-title">Ego Data Capture</span>
+                  <span class="tab-en-title" data-i18n="fw.tab6">Ego Data Capture</span>
                   <div class="tab-arrow" aria-hidden="true">
                     <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
                       <polyline points="9 18 15 12 9 6"></polyline>
@@ -305,25 +314,25 @@
               <div class="fieldwork-panel" id="fw-panel-1">
                 <div class="fieldwork-detail-card">
                   <div class="panel-header-row">
-                    <h3 class="bullets-title">First-Person Inspection</h3>
+                    <h3 class="bullets-title" data-i18n="fw.p1.title">First-Person Inspection</h3>
                   </div>
 
-                  <p class="fw-panel-lead">
+                  <p class="fw-panel-lead" data-i18n="fw.p1.lead">
                     Automated visual inspection doesn't fit manual assembly lines, and manual inspection varies from person to person, often missing critical defects. By bringing AI-assisted quality inspection directly to the line, reGoggles catches defects in real time, helping reduce rework and improve yield.
                   </p>
 
                   <ul class="fw-bullets-list">
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">HD Camera Detects Subtle Defects</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p1.b1">HD Camera Detects Subtle Defects</p>
                     </li>
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">In-Line AI Inspection</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p1.b2">In-Line AI Inspection</p>
                     </li>
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Step-Level Defect Traceability</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p1.b3">Step-Level Defect Traceability</p>
                     </li>
                   </ul>
                 </div>
@@ -333,25 +342,25 @@
               <div class="fieldwork-panel" id="fw-panel-2">
                 <div class="fieldwork-detail-card">
                   <div class="panel-header-row">
-                    <h3 class="bullets-title">Data-Based Improvement</h3>
+                    <h3 class="bullets-title" data-i18n="fw.p2.title">Data-Based Improvement</h3>
                   </div>
 
-                  <p class="fw-panel-lead">
+                  <p class="fw-panel-lead" data-i18n="fw.p2.lead">
                     Production planning relies on line-team experience, and making improvements often takes weeks without data-backed evidence. With end-to-end first-person recordings, reGoggles lets AI quantify operations and recommend concrete improvements.
                   </p>
 
                   <ul class="fw-bullets-list">
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Data-Driven Frontline Analysis</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p2.b1">Data-Driven Frontline Analysis</p>
                     </li>
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Rapid After-Action Reviews</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p2.b2">Rapid After-Action Reviews</p>
                     </li>
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Timeline-Based Anomaly Pinpointing</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p2.b3">Timeline-Based Anomaly Pinpointing</p>
                     </li>
                   </ul>
                 </div>
@@ -361,25 +370,25 @@
               <div class="fieldwork-panel" id="fw-panel-3">
                 <div class="fieldwork-detail-card">
                   <div class="panel-header-row">
-                    <h3 class="bullets-title">On-Site PPE Monitoring</h3>
+                    <h3 class="bullets-title" data-i18n="fw.p3.title">On-Site PPE Monitoring</h3>
                   </div>
 
-                  <p class="fw-panel-lead">
+                  <p class="fw-panel-lead" data-i18n="fw.p3.lead">
                     PPE and hazard detection are critical in chemical and construction industries. Manual safety checks cannot cover the full shift, leaving recurring gaps. Unlike regular safety goggles, reGoggles provides continuous PPE and hazard monitoring throughout the shift.
                   </p>
 
                   <ul class="fw-bullets-list">
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Monitoring While Working</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p3.b1">Monitoring While Working</p>
                     </li>
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Early Danger Alerts</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p3.b2">Early Danger Alerts</p>
                     </li>
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">First-Person Incident Replay for Accountability</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p3.b3">First-Person Incident Replay for Accountability</p>
                     </li>
                   </ul>
                 </div>
@@ -389,25 +398,25 @@
               <div class="fieldwork-panel" id="fw-panel-4">
                 <div class="fieldwork-detail-card">
                   <div class="panel-header-row">
-                    <h3 class="bullets-title">Hands-Free Copilot</h3>
+                    <h3 class="bullets-title" data-i18n="fw.p4.title">Hands-Free Copilot</h3>
                   </div>
 
-                  <p class="fw-panel-lead">
+                  <p class="fw-panel-lead" data-i18n="fw.p4.lead">
                     Calling in an on-site expert is slow and costly, and workers can't easily consult a phone or manual when both hands are occupied. By streaming the worker's first-person view, reGoggles delivers real-time hands-free support from remote experts or AI.
                   </p>
 
                   <ul class="fw-bullets-list">
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Operations Auto-Logged into SOPs</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p4.b1">Operations Auto-Logged into SOPs</p>
                     </li>
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Hands-Free AI Guidance</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p4.b2">Hands-Free AI Guidance</p>
                     </li>
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Remote Experts Collaboration</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p4.b3">Remote Experts Collaboration</p>
                     </li>
                   </ul>
                 </div>
@@ -417,25 +426,25 @@
               <div class="fieldwork-panel" id="fw-panel-5">
                 <div class="fieldwork-detail-card">
                   <div class="panel-header-row">
-                    <h3 class="bullets-title">Evidence Recording</h3>
+                    <h3 class="bullets-title" data-i18n="fw.p5.title">Evidence Recording</h3>
                   </div>
 
-                  <p class="fw-panel-lead">
+                  <p class="fw-panel-lead" data-i18n="fw.p5.lead">
                     Compliance audits in petrochemical and other regulated industries demand airtight process evidence, yet on-site records rarely stand up to scrutiny. With reGoggles, first-person footage records the process in the field while AI verifies compliance in real time.
                   </p>
 
                   <ul class="fw-bullets-list">
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Auto-Linked to Workstation, Operator, and Shift</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p5.b1">Auto-Linked to Workstation, Operator, and Shift</p>
                     </li>
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Open Data Pipelines with Local-First Security</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p5.b2">Open Data Pipelines with Local-First Security</p>
                     </li>
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Real-Time Recording with AI Verification</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p5.b3">Real-Time Recording with AI Verification</p>
                     </li>
                   </ul>
                 </div>
@@ -445,25 +454,25 @@
               <div class="fieldwork-panel" id="fw-panel-6">
                 <div class="fieldwork-detail-card">
                   <div class="panel-header-row">
-                    <h3 class="bullets-title">Ego Data Capture</h3>
+                    <h3 class="bullets-title" data-i18n="fw.p6.title">Ego Data Capture</h3>
                   </div>
 
-                  <p class="fw-panel-lead">
+                  <p class="fw-panel-lead" data-i18n="fw.p6.lead">
                     First-person operation data from real industrial settings is invaluable for training embodied AI. Conventional ego-capture devices lack rugged protection and hard-hat compatibility, so they can't be deployed at many industrial sites. Built for frontline use, reGoggles makes ego data capture possible.
                   </p>
 
                   <ul class="fw-bullets-list">
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Hard-Hat Compatibility</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p6.b1">Hard-Hat Compatibility</p>
                     </li>
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Passive Ego Data Capture</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p6.b2">Passive Ego Data Capture</p>
                     </li>
                     <li class="fw-bullet-item">
                       <span class="bullet-dot"></span>
-                      <p class="fw-bullet-en">Modular Design for Expandable Sensors</p>
+                      <p class="fw-bullet-en" data-i18n="fw.p6.b3">Modular Design for Expandable Sensors</p>
                     </li>
                   </ul>
                 </div>
@@ -496,8 +505,8 @@
 
           <!-- Section Header -->
           <div class="features-header">
-            <h2 class="features-main-title">Designed For Industrial AI</h2>
-            <p class="features-subtitle">
+            <h2 class="features-main-title" data-i18n="feat.title">Designed For Industrial AI</h2>
+            <p class="features-subtitle" data-i18n="feat.subtitle">
               With safety, data capture, and hands-free use at its core, reGoggles fits seamlessly into the industrial intelligence systems of enterprises and developers alike.
             </p>
           </div>
@@ -515,8 +524,8 @@
                 </svg>
               </div>
               <div class="fbento-card-body">
-                <h3 class="fbento-card-title">Goggle-Form Capture and Protection</h3>
-                <p class="fbento-card-desc">Designed to replace standard safety goggles — protection and capture in one device.</p>
+                <h3 class="fbento-card-title" data-i18n="feat.c1.title">Goggle-Form Capture and Protection</h3>
+                <p class="fbento-card-desc" data-i18n="feat.c1.desc">Designed to replace standard safety goggles — protection and capture in one device.</p>
               </div>
             </div>
 
@@ -532,8 +541,8 @@
                 </svg>
               </div>
               <div class="fbento-card-body">
-                <h3 class="fbento-card-title">Modular Sensor Expansion</h3>
-                <p class="fbento-card-desc">Two expansion ports for additional cameras, ToF depth sensors, IMUs, or other custom modules.</p>
+                <h3 class="fbento-card-title" data-i18n="feat.c2.title">Modular Sensor Expansion</h3>
+                <p class="fbento-card-desc" data-i18n="feat.c2.desc">Two expansion ports for additional cameras, ToF depth sensors, IMUs, or other custom modules.</p>
               </div>
             </div>
 
@@ -549,8 +558,8 @@
                 </svg>
               </div>
               <div class="fbento-card-body">
-                <h3 class="fbento-card-title">Hands-Free Audio Interaction</h3>
-                <p class="fbento-card-desc">3 mics and 2 speakers for voice commands and audio feedback — hands-free, eyes on the job.</p>
+                <h3 class="fbento-card-title" data-i18n="feat.c3.title">Hands-Free Audio Interaction</h3>
+                <p class="fbento-card-desc" data-i18n="feat.c3.desc">3 mics and 2 speakers for voice commands and audio feedback — hands-free, eyes on the job.</p>
               </div>
             </div>
 
@@ -564,8 +573,8 @@
                 </svg>
               </div>
               <div class="fbento-card-body">
-                <h3 class="fbento-card-title">Open-Source Firmware and SDK</h3>
-                <p class="fbento-card-desc">Built on the open Allwinner V881 platform — free to develop your own custom apps without lock-in.</p>
+                <h3 class="fbento-card-title" data-i18n="feat.c4.title">Open-Source Firmware and SDK</h3>
+                <p class="fbento-card-desc" data-i18n="feat.c4.desc">Built on the open Allwinner V881 platform — free to develop your own custom apps without lock-in.</p>
               </div>
             </div>
 
@@ -579,8 +588,8 @@
                 </svg>
               </div>
               <div class="fbento-card-body">
-                <h3 class="fbento-card-title">Synchronized Multimodal Capture</h3>
-                <p class="fbento-card-desc">Video, audio, and IMU data streams on one synced timeline.</p>
+                <h3 class="fbento-card-title" data-i18n="feat.c5.title">Synchronized Multimodal Capture</h3>
+                <p class="fbento-card-desc" data-i18n="feat.c5.desc">Video, audio, and IMU data streams on one synced timeline.</p>
               </div>
             </div>
 
@@ -596,8 +605,8 @@
                 </svg>
               </div>
               <div class="fbento-card-body">
-                <h3 class="fbento-card-title">Universal Data Connectivity</h3>
-                <p class="fbento-card-desc">Standard Wi-Fi and BLE interfaces transmit data to your edge AI, cloud AI, and other applications.</p>
+                <h3 class="fbento-card-title" data-i18n="feat.c6.title">Universal Data Connectivity</h3>
+                <p class="fbento-card-desc" data-i18n="feat.c6.desc">Standard Wi-Fi and BLE interfaces transmit data to your edge AI, cloud AI, and other applications.</p>
               </div>
             </div>
 
@@ -615,7 +624,7 @@
           <!-- Top Header (Title Centered) -->
           <div class="expansion-header-grid">
             <div class="header-left">
-              <h2 class="expansion-title">
+              <h2 class="expansion-title" data-i18n="exp.title">
                 One Platform, More to Explore
               </h2>
             </div>
@@ -656,7 +665,7 @@
                   </svg>
                   <div class="vann-dot"></div>
                   <div class="vann-text txt-right">
-                    <span class="vann-title">Mid-Microphone</span>
+                    <span class="vann-title" data-i18n="exp.orig.midmic">Mid-Microphone</span>
                   </div>
                 </div>
 
@@ -667,7 +676,7 @@
                   </svg>
                   <div class="vann-dot"></div>
                   <div class="vann-text txt-right">
-                    <span class="vann-title">Right-Microphone</span>
+                    <span class="vann-title" data-i18n="exp.orig.rightmic">Right-Microphone</span>
                   </div>
                 </div>
 
@@ -678,7 +687,7 @@
                   </svg>
                   <div class="vann-dot"></div>
                   <div class="vann-text txt-right">
-                    <span class="vann-title">USB Type-C</span>
+                    <span class="vann-title" data-i18n="exp.orig.usbc">USB Type-C</span>
                   </div>
                 </div>
 
@@ -689,7 +698,7 @@
                   </svg>
                   <div class="vann-dot"></div>
                   <div class="vann-text txt-right">
-                    <span class="vann-title">Right-Speaker</span>
+                    <span class="vann-title" data-i18n="exp.orig.rightspk">Right-Speaker</span>
                   </div>
                 </div>
 
@@ -700,7 +709,7 @@
                   </svg>
                   <div class="vann-dot"></div>
                   <div class="vann-text">
-                    <span class="vann-title">Main-Camera 12MP RGB</span>
+                    <span class="vann-title" data-i18n="exp.orig.maincam">Main-Camera 12MP RGB</span>
                   </div>
                 </div>
 
@@ -711,7 +720,7 @@
                   </svg>
                   <div class="vann-dot"></div>
                   <div class="vann-text">
-                    <span class="vann-title">Main-IMU 6DOF</span>
+                    <span class="vann-title" data-i18n="exp.orig.mainimu">Main-IMU 6DOF</span>
                   </div>
                 </div>
 
@@ -722,7 +731,7 @@
                   </svg>
                   <div class="vann-dot"></div>
                   <div class="vann-text">
-                    <span class="vann-title">Left-Microphone</span>
+                    <span class="vann-title" data-i18n="exp.orig.leftmic">Left-Microphone</span>
                   </div>
                 </div>
 
@@ -733,7 +742,7 @@
                   </svg>
                   <div class="vann-dot"></div>
                   <div class="vann-text">
-                    <span class="vann-title">Left-Speaker</span>
+                    <span class="vann-title" data-i18n="exp.orig.leftspk">Left-Speaker</span>
                   </div>
                 </div>
 
@@ -744,8 +753,8 @@
                   </svg>
                   <div class="vann-dot"></div>
                   <div class="vann-text">
-                    <span class="vann-title">General Expansion Port</span>
-                    <span class="vann-sub">MIPI CSI B for Additional Camera,<br>ToF, SD Card and Custom Modules</span>
+                    <span class="vann-title" data-i18n="exp.ext.generalTitle">General Expansion Port</span>
+                    <span class="vann-sub" data-i18n-html="exp.ext.generalSub">MIPI CSI B for Additional Camera,<br>ToF, SD Card and Custom Modules</span>
                   </div>
                 </div>
 
@@ -756,8 +765,8 @@
                   </svg>
                   <div class="vann-dot"></div>
                   <div class="vann-text">
-                    <span class="vann-title">Vision Expansion Port</span>
-                    <span class="vann-sub">MIPI CSI B for Additional Camera+IMU<br>and Custom Modules</span>
+                    <span class="vann-title" data-i18n="exp.ext.visionTitle">Vision Expansion Port</span>
+                    <span class="vann-sub" data-i18n-html="exp.ext.visionSub">MIPI CSI B for Additional Camera+IMU<br>and Custom Modules</span>
                   </div>
                 </div>
 
@@ -766,8 +775,8 @@
 
             <!-- Bottom Mode Tabs: Original / Expansion -->
             <div class="expansion-tabs" role="tablist" aria-label="Expansion modes">
-              <button type="button" class="exp-mode-tab active" data-target="image-vision">Original</button>
-              <button type="button" class="exp-mode-tab" data-target="image-extension">Expansion</button>
+              <button type="button" class="exp-mode-tab active" data-target="image-vision" data-i18n="exp.tab.original">Original</button>
+              <button type="button" class="exp-mode-tab" data-target="image-extension" data-i18n="exp.tab.expansion">Expansion</button>
             </div>
 
           </div>
@@ -797,10 +806,10 @@
         <!-- Left Text Content -->
         <div class="protective-container">
           <div class="protective-text-col">
-            <h2 class="protective-title">
+            <h2 class="protective-title" data-i18n="prot.title">
               Built for Frontline Use
             </h2>
-            <p class="protective-subtitle">
+            <p class="protective-subtitle" data-i18n="prot.subtitle">
               The goggle-form design delivers a secure fit and eye protection in frontline environments.
             </p>
           </div>
@@ -826,10 +835,10 @@
 
           <!-- 重新按照没有产品图的方式排版：居中大标题 + 说明文案，下方三列精致毛玻璃卡片横向排列 -->
           <div class="rules-header">
-            <h2 class="rules-main-title">
+            <h2 class="rules-main-title" data-i18n="rules.title">
               Your Data. Your AI. Your Rules.
             </h2>
-            <p class="rules-main-subtitle">
+            <p class="rules-main-subtitle" data-i18n="rules.subtitle">
               Intelligent systems are often undermined by service discontinuation and data leaks — reGoggles counters both risks with open data interfaces and pipelines, giving enterprises true data sovereignty.
             </p>
           </div>
@@ -845,8 +854,8 @@
                 </svg>
               </div>
               <div class="rules-card-text">
-                <h3 class="rules-card-title">Private by Design</h3>
-                <p class="rules-card-desc">
+                <h3 class="rules-card-title" data-i18n="rules.c1.title">Private by Design</h3>
+                <p class="rules-card-desc" data-i18n="rules.c1.desc">
                   Capture video, audio, and IMU data that stays inside your own systems — keeping your workplace data secure.
                 </p>
               </div>
@@ -869,8 +878,8 @@
                 </svg>
               </div>
               <div class="rules-card-text">
-                <h3 class="rules-card-title">Connect Your Preferred AI</h3>
-                <p class="rules-card-desc">
+                <h3 class="rules-card-title" data-i18n="rules.c2.title">Connect Your Preferred AI</h3>
+                <p class="rules-card-desc" data-i18n="rules.c2.desc">
                   Plug in the AI you trust via open data interfaces — from cloud LLMs to fully air-gapped local stacks.
                 </p>
               </div>
@@ -886,8 +895,8 @@
                 </svg>
               </div>
               <div class="rules-card-text">
-                <h3 class="rules-card-title">Set Your Own Rules</h3>
-                <p class="rules-card-desc">
+                <h3 class="rules-card-title" data-i18n="rules.c3.title">Set Your Own Rules</h3>
+                <p class="rules-card-desc" data-i18n="rules.c3.desc">
                   Works with any AI agent or app — bring your own frontline AI workflow.
                 </p>
               </div>
@@ -914,11 +923,11 @@
             <!-- Right Column: Content & Feature Tags -->
             <div class="sdk-content-col">
               
-              <h2 class="sdk-title">
+              <h2 class="sdk-title" data-i18n="sdk.title">
                 Open Source for Developers
               </h2>
               
-              <p class="sdk-subtitle">
+              <p class="sdk-subtitle" data-i18n="sdk.subtitle">
                 Support deep application integration and customization, enabling developers to build on their own terms without being locked into a specific ecosystem.
               </p>
 
@@ -933,8 +942,8 @@
                     </svg>
                   </div>
                   <div class="feature-text">
-                    <h3 class="feature-title">Hack The Firmware</h3>
-                    <p class="feature-desc">Modify firmware to fit your use case.</p>
+                    <h3 class="feature-title" data-i18n="sdk.f1.title">Hack The Firmware</h3>
+                    <p class="feature-desc" data-i18n="sdk.f1.desc">Modify firmware to fit your use case.</p>
                   </div>
                 </div>
 
@@ -947,8 +956,8 @@
                     </svg>
                   </div>
                   <div class="feature-text">
-                    <h3 class="feature-title">Extend The Sensing Stack</h3>
-                    <p class="feature-desc">Add new sensors and data pipelines.</p>
+                    <h3 class="feature-title" data-i18n="sdk.f2.title">Extend The Sensing Stack</h3>
+                    <p class="feature-desc" data-i18n="sdk.f2.desc">Add new sensors and data pipelines.</p>
                   </div>
                 </div>
 
@@ -961,8 +970,8 @@
                     </svg>
                   </div>
                   <div class="feature-text">
-                    <h3 class="feature-title">Integrate Into Your Own System</h3>
-                    <p class="feature-desc">Connect reGoggles to your existing stack.</p>
+                    <h3 class="feature-title" data-i18n="sdk.f3.title">Integrate Into Your Own System</h3>
+                    <p class="feature-desc" data-i18n="sdk.f3.desc">Connect reGoggles to your existing stack.</p>
                   </div>
                 </div>
 
@@ -1004,13 +1013,13 @@
           <!-- Top Header Grid (Title Top-Left, Subtitle Top-Right) -->
           <div class="community-header-grid">
             <div class="header-left">
-              <p class="section-eyebrow-tag">reGoggles Is Evolving</p>
-              <h2 class="community-main-title">
+              <p class="section-eyebrow-tag" data-i18n="comm.eyebrow">reGoggles Is Evolving</p>
+              <h2 class="community-main-title" data-i18n="comm.title">
                 Be One of the First 100 Community Builders
               </h2>
             </div>
             <div class="header-right">
-              <p class="community-subtitle">
+              <p class="community-subtitle" data-i18n="comm.subtitle">
                 We are inviting makers, developers, and industrial engineers to help shape what comes next. Join the community, and become:
               </p>
             </div>
@@ -1027,8 +1036,8 @@
                   <path d="M10 22h4"></path>
                 </svg>
               </div>
-              <h3 class="role-title">Community Builders</h3>
-              <p class="role-desc">Build and show your projects</p>
+              <h3 class="role-title" data-i18n="comm.r1.title">Community Builders</h3>
+              <p class="role-desc" data-i18n="comm.r1.desc">Build and show your projects</p>
             </div>
 
             <!-- Card 2 -->
@@ -1038,8 +1047,8 @@
                   <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
                 </svg>
               </div>
-              <h3 class="role-title">Beta Testers</h3>
-              <p class="role-desc">Try DVTs and share feedback</p>
+              <h3 class="role-title" data-i18n="comm.r2.title">Beta Testers</h3>
+              <p class="role-desc" data-i18n="comm.r2.desc">Try DVTs and share feedback</p>
             </div>
 
             <!-- Card 3 -->
@@ -1049,8 +1058,8 @@
                   <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
                 </svg>
               </div>
-              <h3 class="role-title">KOL Reviewers</h3>
-              <p class="role-desc">Publish reviews and insights</p>
+              <h3 class="role-title" data-i18n="comm.r3.title">KOL Reviewers</h3>
+              <p class="role-desc" data-i18n="comm.r3.desc">Publish reviews and insights</p>
             </div>
           </div>
 
@@ -1058,7 +1067,7 @@
           <div class="actions-block">
             <div class="buttons-group">
               <button class="btn-primary-action" id="join-community-btn">
-                <span>Join Community</span>
+                <span data-i18n="comm.join">Join Community</span>
                 <span class="btn-arrow">→</span>
               </button>
             </div>
@@ -1091,18 +1100,18 @@
 
             <!-- Left Column: Title + Description + Contact Us CTA -->
             <div class="build-left-col">
-              <h2 class="build-title">Customization</h2>
-              <p class="build-description">
+              <h2 class="build-title" data-i18n="cust.title">Customization</h2>
+              <p class="build-description" data-i18n="cust.desc">
                 A professional ecosystem for scaling hardware from sensors to intelligent systems, 0 to 1Mn.
               </p>
-              <p class="build-lead-in">
+              <p class="build-lead-in" data-i18n="cust.lead">
                 Navigate B2B manufacturing through Modular prototyping, Agile production, and Global distribution networks.
               </p>
 
               <!-- CTA Button: Contact Us -->
               <div class="build-cta-wrapper">
                 <a href="https://www.seeedstudio.com/contacts" target="_blank" rel="noopener noreferrer" class="btn-build-cta" id="build-contact-btn">
-                  <span>Contact Us</span>
+                  <span data-i18n="cust.contact">Contact Us</span>
                   <div class="cta-arrow-circle">
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
                       <path d="M1 7H13M13 7L7 1M13 7L7 13" stroke="#142325" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -1127,8 +1136,8 @@
                   </svg>
                 </div>
                 <div class="build-card-text">
-                  <h3 class="feature-name">Modular prototyping</h3>
-                  <p class="feature-desc">Fast prototyping for validated hardware ideas.</p>
+                  <h3 class="feature-name" data-i18n="cust.c1.title">Modular prototyping</h3>
+                  <p class="feature-desc" data-i18n="cust.c1.desc">Fast prototyping for validated hardware ideas.</p>
                 </div>
               </div>
 
@@ -1141,8 +1150,8 @@
                   </svg>
                 </div>
                 <div class="build-card-text">
-                  <h3 class="feature-name">Agile production</h3>
-                  <p class="feature-desc">Customize and manufacture products at scale.</p>
+                  <h3 class="feature-name" data-i18n="cust.c2.title">Agile production</h3>
+                  <p class="feature-desc" data-i18n="cust.c2.desc">Customize and manufacture products at scale.</p>
                 </div>
               </div>
 
@@ -1157,8 +1166,8 @@
                   </svg>
                 </div>
                 <div class="build-card-text">
-                  <h3 class="feature-name">Global distribution networks</h3>
-                  <p class="feature-desc">Reach global markets with channel support.</p>
+                  <h3 class="feature-name" data-i18n="cust.c3.title">Global distribution networks</h3>
+                  <p class="feature-desc" data-i18n="cust.c3.desc">Reach global markets with channel support.</p>
                 </div>
               </div>
 
@@ -1173,15 +1182,15 @@
 
     <!-- 左侧快速切换页面导航（Viture Helix 风格圆点，桌面端可见） -->
     <aside class="screen-nav" id="screen-nav" aria-label="Quick section navigation">
-      <button type="button" class="screen-nav-dot active" data-screen="hero" aria-label="Home"></button>
-      <button type="button" class="screen-nav-dot" data-screen="field-work" aria-label="Applications"></button>
-      <button type="button" class="screen-nav-dot" data-screen="features" aria-label="Features"></button>
-      <button type="button" class="screen-nav-dot" data-screen="sensing-system" aria-label="Expansions"></button>
-      <button type="button" class="screen-nav-dot" data-screen="protective-design" aria-label="Protection Design"></button>
-      <button type="button" class="screen-nav-dot" data-screen="your-rules" aria-label="AI Souvrinty"></button>
-      <button type="button" class="screen-nav-dot" data-screen="open-sdk" aria-label="Open Source"></button>
-      <button type="button" class="screen-nav-dot" data-screen="community-builders" aria-label="Join Community"></button>
-      <button type="button" class="screen-nav-dot" data-screen="customization" aria-label="Customization"></button>
+      <button type="button" class="screen-nav-dot active" data-screen="hero" aria-label="Home" data-i18n-aria="nav.home"></button>
+      <button type="button" class="screen-nav-dot" data-screen="field-work" aria-label="Applications" data-i18n-aria="nav.applications"></button>
+      <button type="button" class="screen-nav-dot" data-screen="features" aria-label="Features" data-i18n-aria="nav.features"></button>
+      <button type="button" class="screen-nav-dot" data-screen="sensing-system" aria-label="Expansions" data-i18n-aria="nav.expansions"></button>
+      <button type="button" class="screen-nav-dot" data-screen="protective-design" aria-label="Protection Design" data-i18n-aria="nav.protection"></button>
+      <button type="button" class="screen-nav-dot" data-screen="your-rules" aria-label="AI Souvrinty" data-i18n-aria="nav.sovereignty"></button>
+      <button type="button" class="screen-nav-dot" data-screen="open-sdk" aria-label="Open Source" data-i18n-aria="nav.openSource"></button>
+      <button type="button" class="screen-nav-dot" data-screen="community-builders" aria-label="Join Community" data-i18n-aria="nav.joinCommunity"></button>
+      <button type="button" class="screen-nav-dot" data-screen="customization" aria-label="Customization" data-i18n-aria="nav.customization"></button>
     </aside>
 
     <div class="modal-backdrop" id="action-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title-text">
@@ -1199,22 +1208,22 @@
         <iframe name="mailchimp_silent_iframe" id="mailchimp_silent_iframe" style="display: none; width: 0; height: 0; border: 0;" aria-hidden="true" tabindex="-1"></iframe>
         <form class="modal-form" id="subscribe-form" action="https://seeedstudio.us11.list-manage.com/subscribe/post?u=0c272aa6642cc5d058579205f&amp;id=4b071a49e3&amp;f_id=0093fde0f0" method="post" target="mailchimp_silent_iframe">
           <div class="modal-field-group">
-            <label for="modal-email-input" class="modal-label">Email Address</label>
+            <label for="modal-email-input" class="modal-label" data-i18n="modal.emailLabel">Email Address</label>
             <div class="modal-input-wrapper">
               <svg class="modal-input-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                 <rect width="20" height="16" x="2" y="4" rx="2"></rect>
                 <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
               </svg>
-              <input type="email" name="EMAIL" id="modal-email-input" placeholder="Enter your email" required class="modal-input" autocomplete="email" />
+              <input type="email" name="EMAIL" id="modal-email-input" placeholder="Enter your email" data-i18n-placeholder="modal.emailPlaceholder" required class="modal-input" autocomplete="email" />
             </div>
           </div>
           <div class="modal-field-group" id="modal-discord-group" style="display: none;">
-            <label for="modal-discord-input" class="modal-label">Discord Username</label>
+            <label for="modal-discord-input" class="modal-label" data-i18n="modal.discordLabel">Discord Username</label>
             <div class="modal-input-wrapper">
               <svg class="modal-input-icon" width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
                 <path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994.021-.041.001-.09-.041-.106a13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.894.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028zM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418z"/>
               </svg>
-              <input type="text" name="MMERGE12" id="modal-discord-input" placeholder="e.g. maker#1234" class="modal-input" autocomplete="username" />
+              <input type="text" name="MMERGE12" id="modal-discord-input" placeholder="e.g. maker#1234" data-i18n-placeholder="modal.discordPlaceholder" class="modal-input" autocomplete="username" />
             </div>
           </div>
 
@@ -1234,7 +1243,7 @@
                   <polyline points="20 6 9 17 4 12"></polyline>
                 </svg>
               </span>
-              <span class="modal-privacy-text" id="modal-privacy-text">
+              <span class="modal-privacy-text" id="modal-privacy-text" data-i18n-html="modal.privacyHtml">
                 By subscribing to our newsletter, you agree to our <a href="https://www.seeedstudio.com/privacy_policy" target="_blank" rel="noopener noreferrer" class="modal-privacy-link">Privacy Policy.</a>
               </span>
             </label>
@@ -1258,7 +1267,7 @@
           <h4 class="modal-success-title" id="modal-success-title-text">Thank you for subscribing!</h4>
           <p class="modal-success-desc" id="modal-success-desc-text">Be the first to know about reGoggles launch and early access.</p>
           <a href="https://discord.com/channels/862602258452578314/1564833194052816976" target="_blank" rel="noopener noreferrer" class="modal-discord-jump-btn" id="modal-discord-jump-btn" style="display: none;">
-            <span>Enter Discord Channel</span>
+            <span data-i18n="modal.discordJump">Enter Discord Channel</span>
             <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
               <path d="M1 7H13M13 7L7 1M13 7L7 13" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
