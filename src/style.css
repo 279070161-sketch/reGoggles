@@ -19,9 +19,9 @@
   
   --shadow-product: drop-shadow(0 35px 55px rgba(0, 0, 0, 0.5));
 
-  /* All Typography set to Montserrat */
-  --font-display: 'Montserrat', sans-serif;
-  --font-body: 'Montserrat', sans-serif;
+  /* All Typography set to Montserrat + Noto Sans SC */
+  --font-display: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  --font-body: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
 
   --header-height: 80px;
   --transition-fast: 0.2s cubic-bezier(0.16, 1, 0.3, 1);
@@ -32,11 +32,11 @@
   box-sizing: border-box;
   margin: 0;
   padding: 0;
-  font-family: 'Montserrat', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
 }
 
 html {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   background-color: var(--bg-primary);
   color: var(--text-primary);
   line-height: 1.5;
@@ -50,7 +50,7 @@ body {
   display: flex;
   flex-direction: column;
   background-color: var(--bg-primary);
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
 }
 
 #app {
@@ -99,7 +99,7 @@ body {
 }
 
 .brand-logo-text {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 1.45rem;
   font-weight: 500;
   letter-spacing: -0.03em;
@@ -120,19 +120,21 @@ body {
 .lang-btn {
   display: inline-flex;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.55rem 1.05rem;
+  justify-content: center;
+  gap: 0.65rem;
+  height: 40px;
+  padding: 0 1.3rem;
   border-radius: 100px;
   background: transparent;
   border: 1px solid rgba(255, 255, 255, 0.35);
   color: #ffffff;
   font-size: 0.85rem;
   font-weight: 500;
+  white-space: nowrap;
   cursor: pointer;
   transition: all var(--transition-fast);
   position: relative;
   z-index: 110;
-  line-height: 1;
 }
 
 .lang-btn:hover {
@@ -153,14 +155,17 @@ body {
 .menu-btn {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.8rem;
-  padding: 0.55rem 1.4rem;
+  height: 40px;
+  padding: 0 1.4rem;
   border-radius: 100px;
   background: transparent;
   border: 1px solid rgba(255, 255, 255, 0.35);
   color: #ffffff;
   font-size: 0.85rem;
   font-weight: 500;
+  white-space: nowrap;
   cursor: pointer;
   transition: all var(--transition-fast);
   position: relative;
@@ -338,16 +343,18 @@ body {
     gap: 0.65rem;
   }
   .lang-btn {
-    padding: 0.36rem 0.78rem;
-    font-size: 0.76rem;
-    gap: 0.32rem;
+    height: 33px;
+    padding: 0 0.95rem;
+    font-size: 0.78rem;
+    gap: 0.5rem;
   }
   .lang-globe-icon {
-    width: 12px;
-    height: 12px;
+    width: 13px;
+    height: 13px;
   }
   .menu-btn {
-    padding: 0.36rem 1rem;
+    height: 33px;
+    padding: 0 1rem;
     font-size: 0.78rem;
     gap: 0.6rem;
   }
@@ -409,16 +416,18 @@ body {
     gap: 0.5rem;
   }
   .lang-btn {
-    padding: 0.32rem 0.65rem;
-    font-size: 0.72rem;
-    gap: 0.25rem;
+    height: 30px;
+    padding: 0 0.8rem;
+    font-size: 0.75rem;
+    gap: 0.42rem;
   }
   .lang-globe-icon {
-    width: 11px;
-    height: 11px;
+    width: 12px;
+    height: 12px;
   }
   .menu-btn {
-    padding: 0.32rem 0.85rem;
+    height: 30px;
+    padding: 0 0.85rem;
     font-size: 0.75rem;
     gap: 0.5rem;
   }
@@ -919,7 +928,7 @@ body {
 .hero-brand-title {
   display: inline-block;
   white-space: nowrap;
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(3.4rem, 7.6vw, 7.8rem); /* 进一步放大字号，大屏极致冲击力 */
   font-weight: 600;
   line-height: 1.14; /* 充足行高，防止字形上下部被裁剪 */
@@ -936,7 +945,7 @@ body {
 }
 
 .hero-intro-text {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(1.15rem, 1.65vw, 1.65rem);
   font-weight: 400;
   line-height: 1.42;
@@ -964,7 +973,7 @@ body {
   gap: 0.7rem;
   padding: clamp(0.75rem, 0.8vw + 0.22rem, 1.22rem) clamp(1.6rem, 1.4vw + 0.5rem, 2.75rem);
   border-radius: 100px;
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(0.94rem, 0.85vw + 0.3rem, 1.35rem);
   font-weight: 600;
   letter-spacing: -0.01em;
@@ -1055,7 +1064,7 @@ body {
 }
 
 .annotation-text {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.68rem;
   font-weight: 400;
   color: var(--text-secondary);
@@ -1316,7 +1325,7 @@ body {
 }
 
 .community-main-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(2.2rem, 3.8vw, 3.8rem);
   font-weight: 600;
   color: #ffffff;
@@ -1332,7 +1341,7 @@ body {
 }
 
 .community-subtitle {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.95rem;
   font-weight: 400;
   color: #ffffff; /* 2026-10-15 改白色，原 #a4b7b8 */
@@ -1379,7 +1388,7 @@ body {
 }
 
 .role-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 1.25rem;
   font-weight: 500;
   color: #ffffff;
@@ -1540,7 +1549,7 @@ body {
 }
 
 .modal-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(1.4rem, 2vw, 1.65rem);
   font-weight: 600;
   color: var(--accent-lime);
@@ -1551,7 +1560,7 @@ body {
 }
 
 .modal-subtitle {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.88rem;
   color: #94a5a8;
   line-height: 1.5;
@@ -1575,7 +1584,7 @@ body {
 }
 
 .modal-label {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.8rem;
   font-weight: 500;
   color: #a0b3b5;
@@ -1607,7 +1616,7 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.12);
   background: rgba(0, 0, 0, 0.35);
   color: #ffffff;
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.9rem;
   line-height: 1.4;
   box-sizing: border-box;
@@ -1639,7 +1648,7 @@ body {
   border-radius: 100px;
   background: #ffffff;
   color: #101719;
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-weight: 600;
   font-size: 0.92rem;
   letter-spacing: -0.01em;
@@ -1758,7 +1767,7 @@ body {
 }
 
 .modal-privacy-text {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.78rem;
   color: #8da4a7;
   line-height: 1.48;
@@ -1802,7 +1811,7 @@ body {
 }
 
 .modal-success-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 1.25rem;
   font-weight: 600;
   color: var(--accent-lime);
@@ -1811,7 +1820,7 @@ body {
 }
 
 .modal-success-desc {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.88rem;
   color: #8da4a7;
   line-height: 1.55;
@@ -1829,7 +1838,7 @@ body {
   border-radius: 999px;
   background: #ffffff;
   color: #101719;
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.88rem;
   font-weight: 600;
   text-decoration: none;
@@ -1859,7 +1868,7 @@ body {
   justify-content: center;
   gap: 0.5rem;
   color: var(--accent-lime);
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.82rem;
   font-weight: 500;
   text-decoration: underline;
@@ -1937,7 +1946,7 @@ body {
 }
 
 .evolving-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(2.2rem, 3.8vw, 3.8rem);
   font-weight: 400;
   color: #ffffff;
@@ -1946,7 +1955,7 @@ body {
 }
 
 .evolving-subtitle {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.95rem;
   font-weight: 400;
   color: #a4b7b8;
@@ -2010,7 +2019,7 @@ body {
 }
 
 .version-tag-bottom {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.88rem;
   font-weight: 500;
   color: rgba(255, 255, 255, 0.7);
@@ -2168,7 +2177,7 @@ body {
 }
 
 .features-main-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(2.2rem, 3.4vw, 3.4rem);
   font-weight: 600;
   color: #ffffff;
@@ -2179,7 +2188,7 @@ body {
 }
 
 .features-subtitle {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(0.92rem, 1.05vw, 1.08rem);
   font-weight: 400;
   color: #a6bbbc;
@@ -2313,7 +2322,7 @@ body {
 }
 
 .fbento-card-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(1.12rem, 1.25vw, 1.3rem);
   font-weight: 600;
   color: #ffffff;
@@ -2323,7 +2332,7 @@ body {
 }
 
 .fbento-card-desc {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(0.86rem, 0.95vw, 0.94rem);
   font-weight: 400;
   color: #a6bbbc;
@@ -2464,7 +2473,7 @@ body {
 }
 
 .expansion-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(2.2rem, 3.8vw, 3.8rem);
   font-weight: 600;
   color: #ffffff;
@@ -2476,7 +2485,7 @@ body {
 }
 
 .expansion-subtitle {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.95rem;
   font-weight: 400;
   color: #a4b7b8;
@@ -2510,7 +2519,7 @@ body {
 }
 
 .exp-mode-tab {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.96rem;
   font-weight: 600;
   letter-spacing: 0.05em;
@@ -2581,7 +2590,7 @@ body {
 }
 
 .item-index {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 1.1rem;
   font-weight: 700;
   color: var(--accent-lime);
@@ -2594,7 +2603,7 @@ body {
 }
 
 .item-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(1.2rem, 1.7vw, 1.7rem);
   font-weight: 400;
   color: rgba(255, 255, 255, 0.6);
@@ -2635,7 +2644,7 @@ body {
 }
 
 .item-desc {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.92rem;
   font-weight: 400;
   color: #a4b7b8;
@@ -2852,7 +2861,7 @@ body {
 }
 
 .vann-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 1.08rem; /* 标注文字字号调大 */
   font-weight: 400; /* 与副行一致，不加粗 */
   letter-spacing: 0.02em;
@@ -2865,7 +2874,7 @@ body {
 }
 
 .vann-sub {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 1.08rem; /* 与主行字号一致 */
   font-weight: 400;
   letter-spacing: 0.02em;
@@ -2997,7 +3006,7 @@ body {
   -webkit-backdrop-filter: blur(12px);
   border: 1px solid var(--accent-lime);
   color: #ffffff;
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.76rem;
   font-weight: 600;
   padding: 0.4rem 0.8rem;
@@ -3217,7 +3226,7 @@ body {
 }
 
 .rules-main-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(2.3rem, 3.8vw, 3.8rem);
   font-weight: 600;
   color: #142325;
@@ -3229,7 +3238,7 @@ body {
 }
 
 .rules-main-subtitle {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(0.98rem, 1.15vw, 1.12rem);
   font-weight: 400;
   color: #435457;
@@ -3301,7 +3310,7 @@ body {
 }
 
 .rules-card-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(1.18rem, 1.35vw, 1.35rem);
   font-weight: 600;
   color: #142325;
@@ -3311,7 +3320,7 @@ body {
 }
 
 .rules-card-desc {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(0.9rem, 1.02vw, 0.96rem);
   font-weight: 400;
   color: #4c5d60;
@@ -3470,7 +3479,7 @@ body {
 }
 
 .protective-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(2.2rem, 3.8vw, 3.6rem);
   font-weight: 600;
   color: #ffffff;
@@ -3481,7 +3490,7 @@ body {
 }
 
 .protective-subtitle {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 1.18rem;
   font-weight: 400;
   color: #a4b7b8;
@@ -3653,7 +3662,7 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.2);
   padding: 0.35rem 0.85rem;
   border-radius: 999px;
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.75rem;
   font-weight: 600;
   letter-spacing: 0.04em;
@@ -3681,7 +3690,7 @@ body {
 }
 
 .rules-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(2.2rem, 3.6vw, 3.6rem);
   font-weight: 600;
   color: #142325;
@@ -3748,7 +3757,7 @@ body {
 }
 
 .rules-card-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 1.15rem;
   font-weight: 600;
   color: #142325;
@@ -3757,7 +3766,7 @@ body {
 }
 
 .rules-card-desc {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.9rem;
   font-weight: 400;
   color: #4c5d60;
@@ -3852,7 +3861,7 @@ body {
 }
 
 .sdk-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(2.2rem, 3.6vw, 3.6rem);
   font-weight: 600;
   color: #142325;
@@ -3862,7 +3871,7 @@ body {
 }
 
 .sdk-subtitle {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 1rem;
   font-weight: 400;
   color: #4c5d60;
@@ -3918,7 +3927,7 @@ body {
 }
 
 .feature-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 1.15rem;
   font-weight: 600;
   color: #142325;
@@ -3927,7 +3936,7 @@ body {
 }
 
 .feature-desc {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.9rem;
   font-weight: 400;
   color: #4c5d60;
@@ -4014,7 +4023,7 @@ body {
 }
 
 .applications-main-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(2.2rem, 3.8vw, 3.8rem);
   font-weight: 600;
   color: #ffffff;
@@ -4125,7 +4134,7 @@ body {
 }
 
 .slide-theme-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(1.8rem, 2.5vw, 2.5rem);
   font-weight: 600;
   color: #ffffff;
@@ -4136,7 +4145,7 @@ body {
 }
 
 .slide-theme-subtitle {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 1.15rem;
   font-weight: 400;
   color: #a4b7b8;
@@ -4238,7 +4247,7 @@ body {
 }
 
 .card-title-bold {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(1.15rem, 1.5vw, 1.7rem); /* 图内文字再加大 */
   font-weight: 600;
   color: #ffffff;
@@ -4353,7 +4362,7 @@ body {
 
 /* 标题：移入左列与文字、CTA 同侧 */
 .build-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(2rem, 3.6vw, 3.2rem);
   font-weight: 600;
   color: #ffffff;
@@ -4398,7 +4407,7 @@ body {
 }
 
 .build-description {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(1.02rem, 1.4vw, 1.28rem);
   font-weight: 400;
   color: #e2edee;
@@ -4411,7 +4420,7 @@ body {
 }
 
 .build-lead-in {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(1.02rem, 1.4vw, 1.28rem);
   font-weight: 400;
   color: #b8ccce;
@@ -4495,7 +4504,7 @@ body {
 }
 
 .feature-name {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 1.08rem;
   font-weight: 600;
   color: #ffffff;
@@ -4505,7 +4514,7 @@ body {
 }
 
 .feature-desc {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.9rem;
   font-weight: 400;
   color: #a6bbbc;
@@ -4528,7 +4537,7 @@ body {
   padding: 0.35rem 0.35rem 0.35rem 1.4rem;
   border-radius: 100px;
   border: 1px solid var(--accent-lime);
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.95rem;
   font-weight: 700;
   cursor: pointer;
@@ -4622,7 +4631,7 @@ body {
 }
 
 .preloader-counter {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: 0.95rem;
   font-weight: 400;
   color: var(--text-secondary);
@@ -5004,7 +5013,7 @@ body {
 
 /* 大屏状态：标题与介绍文字严格左对齐，字号规格与 Section 3 (Features) 统一一致 */
 .fieldwork-main-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(2.2rem, 3.4vw, 3.4rem);
   font-weight: 600;
   color: #ffffff;
@@ -5016,7 +5025,7 @@ body {
 }
 
 .fieldwork-subtitle {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(0.86rem, 0.95vw, 0.98rem);
   font-weight: 400;
   color: #a6bbbc;
@@ -5123,7 +5132,7 @@ body {
 }
 
 .tab-en-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(0.82rem, 0.88vw, 0.92rem);
   font-weight: 500;
   line-height: 1.35;
@@ -5208,7 +5217,7 @@ body {
 }
 
 .bullets-title {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(1.06rem, 1.25vw, 1.22rem);
   font-weight: 600;
   color: #ffffff;
@@ -5247,7 +5256,7 @@ body {
 }
 
 .fw-bullet-en {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(0.82rem, 0.88vw, 0.88rem);
   font-weight: 400;
   line-height: 1.52;
@@ -5257,7 +5266,7 @@ body {
 
 /* Panel Lead Introductory Paragraph (Matches Figma design) */
 .fw-panel-lead {
-  font-family: 'Montserrat', sans-serif !important;
+  font-family: 'Montserrat', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif !important;
   font-size: clamp(0.84rem, 0.9vw, 0.9rem);
   font-weight: 400;
   line-height: 1.55;
@@ -5701,6 +5710,41 @@ body {
     padding-right: clamp(2rem, 6vw, 3.5rem) !important;
   }
 }
+
+/* ==========================================================================
+   中文版第二屏（Field Work）局部字号微调：整体放大一个字号
+   ========================================================================== */
+html[lang="zh-CN"] .fieldwork-subtitle {
+  font-size: clamp(0.98rem, 1.08vw, 1.12rem);
+}
+
+html[lang="zh-CN"] .tab-en-title {
+  font-size: clamp(0.94rem, 1.02vw, 1.05rem);
+}
+
+html[lang="zh-CN"] .fw-panel-lead {
+  font-size: clamp(0.96rem, 1.04vw, 1.05rem);
+}
+
+html[lang="zh-CN"] .fw-bullet-en {
+  font-size: clamp(0.94rem, 1.02vw, 1.02rem);
+}
+
+@media (min-width: 821px) and (max-height: 850px) {
+  html[lang="zh-CN"] .fieldwork-subtitle {
+    font-size: clamp(0.92rem, 1vw, 1.02rem);
+  }
+  html[lang="zh-CN"] .tab-en-title {
+    font-size: 0.92rem;
+  }
+  html[lang="zh-CN"] .fw-panel-lead {
+    font-size: 0.94rem;
+  }
+  html[lang="zh-CN"] .fw-bullet-en {
+    font-size: 0.92rem;
+  }
+}
+
 
 
 
