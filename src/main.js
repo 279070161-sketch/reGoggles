@@ -338,7 +338,7 @@ function initApp() {
       return; // 允许 <a> 标签原生通过 target="_blank" 打开页面
     }
     if (e && e.preventDefault) e.preventDefault();
-    window.open('https://www.seeedstudio.com/contacts', '_blank', 'noopener,noreferrer');
+    window.open('https://docs.google.com/forms/d/e/1FAIpQLSdeWjPPHA_orgoDbsES4A_fsP4bHeOsbbtGSKGhObkvSF_pjg/viewform?usp=header', '_blank', 'noopener,noreferrer');
   };
 
   if (navContactBtn) navContactBtn.addEventListener('click', handleContactClick);
