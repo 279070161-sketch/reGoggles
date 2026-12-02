@@ -399,7 +399,7 @@ export function applyTranslations(lang) {
     langBtn.setAttribute('aria-label', dict['nav.langSwitchLabel'] || 'Switch language');
     const langText = langBtn.querySelector('.lang-text');
     if (langText) {
-      langText.textContent = lang === 'zh' ? '中文' : 'EN';
+      langText.textContent = lang === 'zh' ? 'CN' : 'EN';
     }
   }
 }
