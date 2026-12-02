@@ -394,13 +394,10 @@ export function applyTranslations(lang) {
     }
   });
 
-  const langBtn = document.getElementById('lang-toggle-btn');
-  if (langBtn) {
-    langBtn.setAttribute('aria-label', dict['nav.langSwitchLabel'] || 'Switch language');
-    const langText = langBtn.querySelector('.lang-text');
-    if (langText) {
-      langText.textContent = lang === 'zh' ? 'CN' : 'EN';
-    }
-  }
+  document.querySelectorAll('.lang-switch-btn[data-lang-target]').forEach((btn) => {
+    const isActive = btn.dataset.langTarget === lang;
+    btn.classList.toggle('active', isActive);
+    btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+  });
 }
 

@@ -513,16 +513,18 @@ function initApp() {
   });
 
   // ==========================================================================
-  // Header Language Switcher (EN / 中文)
+  // Header Language Switcher (EN / CN)
   // ==========================================================================
-  const langToggleBtn = document.getElementById('lang-toggle-btn');
-  if (langToggleBtn) {
-    langToggleBtn.addEventListener('click', () => {
-      currentLang = currentLang === 'en' ? 'zh' : 'en';
+  const langSwitchBtns = document.querySelectorAll('.lang-switch-btn[data-lang-target]');
+  langSwitchBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const targetLang = btn.dataset.langTarget;
+      if (!targetLang || targetLang === currentLang) return;
+      currentLang = targetLang;
       saveLang(currentLang);
       applyTranslations(currentLang);
       trackEvent('lang_switch', '切换语言: ' + currentLang, {
-        target: 'lang-toggle-btn',
+        target: btn.id || 'lang-switch-btn',
         extra_info: currentLang,
         section: 'Navigation'
       });
@@ -531,7 +533,7 @@ function initApp() {
         measureScreenNav();
       });
     });
-  }
+  });
 
   // ==========================================================================
   // Header Navigation Menu Toggle & Smooth Anchor Scroll Logic
